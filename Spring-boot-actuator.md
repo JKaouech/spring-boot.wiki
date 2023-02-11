@@ -1,7 +1,6 @@
 # Spring boot actuator
 
 ## 1- Actuator
-------------
 
 Actuator endpoints let you monitor and interact with your Spring Boot application.
 
@@ -120,10 +119,8 @@ management.info:
   build.enabled: true
 ```
 
-[========]
-
 ## 2- Startup Tracking
-------------
+
 Tracking the various steps during application startup can provide useful information that can help us to understand the time spent during various phases of application startup. Such instrumentation can also improve our understanding of the context lifecycle and the application startup sequence.
 
 ### 2.1 Setup
