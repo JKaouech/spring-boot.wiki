@@ -1,5 +1,3 @@
-# Spring boot actuator
-
 ## 1- Actuator
 
 Actuator endpoints let you monitor and interact with your Spring Boot application.
