@@ -213,7 +213,6 @@ We can see our Dashboard that we have already configured
 
 ![](https://raw.githubusercontent.com/JKaouech/spring-boot/master/spring-prometheus/doc/images/grafana-02.PNG)
 
-## 3- Loki
 
 # REF
 
