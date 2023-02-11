@@ -182,8 +182,10 @@ public static void main(String[] args) {
 Here, we've used the addFilter method to only instrument steps with the specified name.
 
 
+## 4. Source code
+The complete source code of this article can be found [over on GitHub.](https://github.com/JKaouech/spring-boot/tree/master/spring-actuator)
 
-# REF
+## REF
 
 https://www.baeldung.com/spring-boot-actuators
 
