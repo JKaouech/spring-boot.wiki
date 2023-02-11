@@ -198,7 +198,7 @@ We can see our Dashboard that we have already configured
 ## 4. Source code
 The complete source code of this article can be found [over on GitHub.](https://github.com/JKaouech/spring-boot/tree/master/spring-prometheus)
 
-## REF
+## Reference
 
 https://refactorfirst.com/spring-boot-prometheus-grafana
 
