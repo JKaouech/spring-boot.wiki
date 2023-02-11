@@ -1,20 +1,5 @@
 In this article, we will be looking into how we can monitor our Spring Boot application using Grafana. We would be looking into the whole setup and create a simple dashboard to view some metrics.
 
-## Table of contents
-- [Application](#1-application)
-  - [Actuator](#11--actuator)
-  - [Setup](#12--setup)
-- [Prometheus](#2--prometheus)
-  - [Configuration file](#21-configuration-file)
-  - [Start service](#22-start-service)
-  - [Test](#23-test)
-- [Grafana](#3--grafana)
-  - [Datasource](#31-datasource)
-  - [Dashboard](#32-dashboard)
-  - [Start service](#33-start-service)
-  - [Test](#34-test)
-- [REF](#ref)
-
 ## 1. Application
 Spring Boot is a very popular microservice framework that significantly simplifies web application development by providing Java developers with a platform to get started with an auto-configurable, production-grade Spring application.
 
@@ -210,8 +195,10 @@ We can see our Dashboard that we have already configured
 
 ![](https://raw.githubusercontent.com/JKaouech/spring-boot/master/spring-prometheus/doc/images/grafana-02.PNG)
 
+## Source code
+the complete source code of this article can be found [over on GitHub.](https://github.com/JKaouech/spring-boot/tree/master/spring-prometheus)
 
-# REF
+## REF
 
 https://refactorfirst.com/spring-boot-prometheus-grafana
 
