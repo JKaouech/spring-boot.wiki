@@ -1,5 +1,5 @@
 
-## 4. Source code
+## Source code
 The complete source code of this article can be found [over on GitHub.](https://github.com/JKaouech/spring-boot/tree/master/spring-admin)
 
 ## Reference
