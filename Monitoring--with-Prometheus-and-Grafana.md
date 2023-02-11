@@ -1,7 +1,4 @@
-# Monitoring Spring Boot Application with Prometheus and Grafana
-
 In this article, we will be looking into how we can monitor our Spring Boot application using Grafana. We would be looking into the whole setup and create a simple dashboard to view some metrics.
-
 
 ## Table of contents
 - [Application](#1-application)
