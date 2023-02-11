@@ -6,7 +6,7 @@ Spring Boot is a very popular microservice framework that significantly simplifi
 ### 1.1- Actuator
 
 Actuator endpoints let you monitor and interact with your Spring Boot application.
-Read this article for more details : [spring-actuator](https://github.com/JKaouech/spring-boot/tree/master/spring-actuator "spring-actuator")
+Read this article for more details : [spring boot actuator](https://github.com/JKaouech/spring-boot/wiki/Spring-boot-actuator)
 
 ### 1.2- Setup
 #### Prometheus dependency
